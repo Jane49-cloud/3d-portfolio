@@ -60,7 +60,7 @@ export const caseStudies = [
     role: "I designed, built and launched the app.",
     summary:
       "An intermittent fasting tracker with a timer, custom fasting schedules, reminders and a history of past fasts and streaks.",
-    outcome: "Published on Google Play",
+    outcome: "Published on Google Play and reached 1,000+ downloads",
     stack: ["React Native", "Expo", "Node.js", "PostgreSQL"],
     architecture: true,
     links: [
