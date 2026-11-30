@@ -63,9 +63,9 @@ const Tech = () => {
       <div className="section-inner">
         <motion.header
           className="notes-heading"
-          initial={{ opacity: 0, y: 42 }}
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         >
           <p className="eyebrow"><span>03</span> Tools I use</p>
@@ -82,9 +82,9 @@ const Tech = () => {
         <motion.div
           className="toolbox"
           id="toolbox"
-          initial={{ opacity: 0, y: 48, scale: 0.975 }}
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0, scale: 1 }}
-          viewport={{ once: false, amount: 0.12 }}
+          viewport={{ once: true, amount: 0.12 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="toolbox-intro">
@@ -133,9 +133,9 @@ const Tech = () => {
         <motion.div
           className="writing-block"
           id="notes"
-          initial={{ opacity: 0, y: 46 }}
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.12 }}
+          viewport={{ once: true, amount: 0.12 }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         >
           <motion.div
@@ -152,7 +152,7 @@ const Tech = () => {
             className="notes-grid"
             initial="hidden"
             whileInView="show"
-            viewport={{ once: false, amount: 0.1 }}
+            viewport={{ once: true, amount: 0.1 }}
             variants={{ show: { transition: { staggerChildren: 0.08 } } }}
           >
             {notes.map((note) => (
@@ -162,11 +162,11 @@ const Tech = () => {
                 target="_blank"
                 rel="noreferrer"
                 variants={{
-                  hidden: { opacity: 0, y: 34, scale: 0.96 },
+                  hidden: { opacity: 0, y: 10 },
                   show: { opacity: 1, y: 0, scale: 1 },
                 }}
                 transition={{ duration: 0.52, ease: [0.22, 1, 0.36, 1] }}
-                whileHover={{ y: -5 }}
+                whileHover={{ y: -2 }}
               >
                 <span>{note.number}</span>
                 <small>{note.label}</small>

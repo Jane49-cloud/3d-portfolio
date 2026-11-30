@@ -85,23 +85,8 @@
         font-size: 11.2px;
         line-height: 1.58;
       }
-      .strengths {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 4mm;
-      }
-      .strength {
-        padding: 4mm;
-        border-top: 2px solid #b96732;
-        background: #f5f3ef;
-      }
-      .strength strong {
-        display: block;
-        margin-bottom: 1.5mm;
-        font-size: 10.5px;
-      }
-      .strength p {
-        color: #555a5c;
+      .page:first-child .entry {
+        font-size: 11.2px;
       }
       .entry {
         margin-bottom: 5.5mm;
@@ -241,41 +226,12 @@
       <section>
         <h2>Profile</h2>
         <p class="summary">
-          Full-stack software developer with experience delivering web and
-          mobile applications from requirements and research through design,
-          implementation, testing, release and maintenance. My work also
-          includes team coordination, training, code review, customer support
-          and translating user needs into practical solutions. I value
-          precision, continuous learning, customer satisfaction and improving
-          both the product and the way a team delivers it.
+          I'm a full-stack software developer with a background in Business
+          Information Technology. I build web and mobile applications and stay
+          involved after release, when people start using them and new problems
+          come up. I've also led day-to-day work on a development team, reviewed
+          code and helped colleagues get up to speed.
         </p>
-      </section>
-
-      <section>
-        <h2>What I bring</h2>
-        <div class="strengths">
-          <div class="strength">
-            <strong>End-to-end delivery</strong>
-            <p>
-              Taking work from requirements and research through implementation,
-              testing, release and support.
-            </p>
-          </div>
-          <div class="strength">
-            <strong>Broad technical range</strong>
-            <p>
-              Working across web, mobile, APIs, data, state management,
-              infrastructure and third-party services.
-            </p>
-          </div>
-          <div class="strength">
-            <strong>Team contribution</strong>
-            <p>
-              Coordinating delivery, reviewing work, training colleagues and
-              communicating with customers and stakeholders.
-            </p>
-          </div>
-        </div>
       </section>
 
       <section>
@@ -289,26 +245,25 @@
           <p class="role">Web &amp; Mobile Developer</p>
           <ul>
             <li>
-              Build React Native journeys for member groups, wallets, deposits,
+              Build React Native features for member groups, wallets, deposits,
               transfers, agent withdrawals, loans and repayments.
             </li>
             <li>
-              Develop React administration workflows with server-driven
-              pagination, multiple filters, status controls and debounced
-              search.
+              Build React tools that let administrators search and filter
+              records and update their status.
             </li>
             <li>
-              Integrate Go APIs using Redux Toolkit and RTK Query, and
-              collaborate with backend engineers to clarify financial records,
-              actors and business rules.
+              Integrate Go APIs with Redux Toolkit and RTK Query. Work with
+              backend engineers to make transaction records clear about who
+              sent and received the money.
             </li>
             <li>
-              Built an administration activity tracker that translates
-              last-access data into clear operational health categories.
+              Built a tracker that flags inactive administrators based on
+              when they last accessed the platform.
             </li>
             <li>
-              Prepare end-to-end stakeholder demonstrations and document
-              product, integration and application-security concerns.
+              Demo deposits, transfers and agent withdrawals to stakeholders
+              and document issues found during development.
             </li>
           </ul>
         </article>
@@ -321,25 +276,20 @@
           <p class="role">System Developer</p>
           <ul>
             <li>
-              Led day-to-day engineering work within the development team,
-              coordinated tasks, followed up delivery and supported
-              implementation decisions.
+              Worked on an import and export platform for tracking shipments
+              and connecting the people involved.
             </li>
             <li>
-              Worked across a broad set of web and mobile product features
-              rather than a single administration interface.
+              Assigned tasks and reviewed and approved code changes while
+              building web and mobile features alongside the team.
             </li>
             <li>
-              Built React and Next.js interfaces with TypeScript, API
-              integration and application-state management.
+              Built React and Next.js interfaces in TypeScript and connected
+              them to the APIs.
             </li>
             <li>
-              Reviewed work, tested product journeys and trained team members on
-              project workflows, tools and implementation practices.
-            </li>
-            <li>
-              Contributed to requirements clarification, UI/UX decisions,
-              research, verification and stakeholder-facing delivery.
+              Trained teammates on the project's tools and workflows, helped
+              clarify requirements and tested features before delivery.
             </li>
           </ul>
         </article>
@@ -352,16 +302,12 @@
           <p class="role">Full-Stack Web Developer</p>
           <ul>
             <li>
-              Delivered customer websites from requirements collection and
-              technical research through implementation and ongoing maintenance.
+              Gathered requirements from clients, researched options and built
+              their websites.
             </li>
             <li>
-              Translated customer details and changing requirements into scoped
-              development tasks and product updates.
-            </li>
-            <li>
-              Worked across code implementation, maintenance, content creation,
-              code review and project coordination.
+              Maintained the sites, updated content and reviewed code as client
+              needs changed.
             </li>
           </ul>
         </article>
@@ -374,21 +320,16 @@
           <p class="role">Full-Stack Web Developer</p>
           <ul>
             <li>
-              Worked on a multi-vendor e-commerce platform spanning customer,
-              vendor and administration experiences.
+              Led development and delivery of a multi-vendor marketplace.
             </li>
             <li>
-              Developed and maintained full-stack product features while
-              supporting requirements gathering and ongoing platform
-              improvements.
+              Built the seller, customer and admin interfaces. Sellers could
+              sign up and list products, customers could shop, and admins could
+              manage the marketplace.
             </li>
             <li>
-              Investigated issues across the purchasing and vendor workflows,
-              delivered fixes and supported users after implementation.
-            </li>
-            <li>
-              Contributed to code maintenance, review and coordination as the
-              product evolved.
+              Fixed issues in the seller and purchasing flows and supported
+              users after launch.
             </li>
           </ul>
         </article>
@@ -411,10 +352,9 @@
                 Founder, Product Designer &amp; Full-Stack Mobile Engineer
               </p>
               <p>
-                Independently designed, developed and launched a fasting and
-                wellness application combining fasting sessions, hydration,
-                progress history, educational content and community
-                participation.
+                I designed, built and launched LifeFast, an app for tracking
+                fasts and hydration, reviewing progress and taking part in a
+                fasting community.
               </p>
               <ul>
                 <li>
@@ -434,8 +374,9 @@
                   notifications, advertising and in-app purchase experiments.
                 </li>
                 <li>
-                  Migrated data from CockroachDB to PostgreSQL and replaced
-                  blocked SMTP infrastructure with transactional email.
+                  Moved the data from CockroachDB to PostgreSQL and switched
+                  email providers when the hosting setup blocked password-reset
+                  emails.
                 </li>
                 <li>
                   Managed EAS builds, closed testing, Google Play compliance and
@@ -443,11 +384,10 @@
                 </li>
               </ul>
               <span class="outcome"
-                >Published globally on Google Play·1k+ downloads</span
+                >Published globally on Google Play · 1,000+ downloads</span
               >
             </article>
           </section>
-          <!-- new -->
           <section>
             <h2>Additional Projects</h2>
             <div class="entry">
@@ -458,28 +398,12 @@
               <p class="role">Full-Stack Web Developer</p>
               <ul>
                 <li>
-                  Designed, built and deployed the institute's web presence,
-                  managing hosting, domain configuration and technical SEO
-                  indexing via Google Search Console.
+                  Designed and launched the institute's website, set up its
+                  hosting and domain, and used Google Search Console to help
+                  get it indexed.
                 </li>
               </ul>
             </div>
-          </section>
-
-          <section>
-            <h2>Engineering Highlights</h2>
-            <ul>
-              <li>
-                <strong>Team Enablement:</strong> Led day-to-day task
-                coordination, peer code reviews and developer onboarding across
-                web and mobile teams.
-              </li>
-              <li>
-                <strong>Production Operations:</strong> Hands-on experience with
-                database migrations, transactional email deliverability, crash
-                monitoring and app store compliance.
-              </li>
-            </ul>
           </section>
 
           <section>

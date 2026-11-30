@@ -30,7 +30,7 @@ export const workHistory = [
     period: "Oct 2024 — Feb 2025",
     focus: "Team delivery and product work",
     summary:
-      "Led day-to-day engineering work, coordinated delivery, reviewed and tested product journeys, trained team members, and worked across web and mobile features.",
+      "Built web and mobile features for an import and export platform for tracking shipments and connecting the people involved. Assigned tasks, reviewed and approved code changes, tested features and trained teammates.",
   },
   {
     number: "03",
@@ -48,7 +48,7 @@ export const workHistory = [
     period: "2023 — 2024",
     focus: "Multi-vendor e-commerce",
     summary:
-      "Worked on a multi-vendor commerce platform across customer, vendor and administrative experiences, supporting feature delivery, workflow fixes and ongoing platform improvements.",
+      "Led delivery of a multi-vendor marketplace. Built the seller, customer and admin interfaces so sellers could sign up and list products, customers could shop, and admins could manage the marketplace.",
   },
 ];
 
@@ -57,12 +57,10 @@ export const caseStudies = [
     number: "01",
     name: "LifeFast",
     label: "Independent product · Wellness",
-    role: "A personal product I designed and built",
+    role: "I designed, built and launched the app.",
     summary:
-      "A production fasting companion that goes beyond a timer—bringing hydration, progress, education and community into one mobile experience.",
-    outcome: "Published on Google Play and reached 500+ downloads",
-    metric: "500+",
-    metricLabel: "downloads",
+      "An intermittent fasting tracker with a timer, custom fasting schedules, reminders and a history of past fasts and streaks.",
+    outcome: "Published on Google Play",
     stack: ["React Native", "Expo", "Node.js", "PostgreSQL"],
     architecture: true,
     links: [
@@ -73,13 +71,13 @@ export const caseStudies = [
       { label: "Visit LifeFast", href: "https://lifefast.online/" },
     ],
     scope: [
-      "React Native application, Node.js API and supporting administration interface",
-      "PostgreSQL data, DigitalOcean hosting, Nginx, domains and SSL",
-      "Authentication, transactional email, notifications and purchase experiments",
-      "Closed testing, Play Store requirements and the production release",
+      "Built the React Native and Expo app, the Node.js API and supporting admin tools.",
+      "Set up DigitalOcean hosting, Nginx, domains and HTTPS. Migrated the database from CockroachDB to PostgreSQL.",
+      "Integrated sign-in, password-reset email and notifications, and experimented with in-app purchases.",
+      "Ran closed testing and handled Google Play review and release.",
     ],
     challenge:
-      "The project changed shape several times. I migrated its data to PostgreSQL, replaced an email setup that would not work on the server, and corrected Play Store review issues along the way.",
+      "When the hosting setup blocked password-reset emails, I switched email providers.",
   },
   {
     number: "02",

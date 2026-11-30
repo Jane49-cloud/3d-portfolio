@@ -6,9 +6,9 @@ const WorkHistory = () => (
     <div className="section-inner">
       <motion.header
         className="history-heading"
-        initial={{ opacity: 0, y: 34 }}
+        initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.3 }}
+        viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
       >
         <p className="eyebrow"><span>02</span> Work history</p>
@@ -36,11 +36,11 @@ const WorkHistory = () => (
             <motion.article
               key={job.company}
               className={`history-card history-card-${index + 1}`}
-              initial={{ opacity: 0, y: index % 2 ? 36 : -36 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.6, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -2 }}
             >
               <div className="history-card-top">
                 <span className="history-number">{job.number}</span>

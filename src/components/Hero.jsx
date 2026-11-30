@@ -9,7 +9,7 @@ const route = [
 ];
 
 const fade = {
-  hidden: { opacity: 0, y: 26 },
+  hidden: { opacity: 0, y: 10 },
   show: { opacity: 1, y: 0 },
 };
 
@@ -89,7 +89,7 @@ const Hero = () => {
 
         <motion.div
           className="ownership-board"
-          initial={{ opacity: 0, scale: 0.96 }}
+          initial={{ opacity: 0 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.85, delay: 0.16 }}
           aria-label="A quick overview of Jane's work"

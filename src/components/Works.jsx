@@ -4,11 +4,11 @@ import { caseStudies, projects } from "../constants";
 const CaseStudy = ({ study, index }) => (
   <motion.article
     className={index === 0 ? "case-study featured" : "case-study"}
-    initial={{ opacity: 0, y: 52, scale: 0.985 }}
+    initial={{ opacity: 0, y: 10 }}
     whileInView={{ opacity: 1, y: 0, scale: 1 }}
-    viewport={{ once: false, amount: 0.1 }}
+    viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-    whileHover={{ y: -4 }}
+    whileHover={{ y: -2 }}
   >
     <header className="case-study-header">
       <div>
@@ -29,7 +29,7 @@ const CaseStudy = ({ study, index }) => (
           <motion.figure
             key={visual.alt}
             variants={{
-              hidden: { opacity: 0, y: 24, rotate: 1 },
+              hidden: { opacity: 0, y: 10, rotate: 1 },
               show: { opacity: 1, y: 0, rotate: 0 },
             }}
             transition={{ duration: 0.5 }}
@@ -42,7 +42,7 @@ const CaseStudy = ({ study, index }) => (
     ) : study.confidential ? (
       <motion.div
         className="case-workflow"
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0, scale: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
@@ -117,9 +117,9 @@ const Works = () => (
     <div className="section-inner">
       <motion.header
         className="section-heading work-heading"
-        initial={{ opacity: 0, y: 42 }}
+        initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.25 }}
+        viewport={{ once: true, amount: 0.25 }}
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
       >
         <div>
@@ -141,9 +141,9 @@ const Works = () => (
 
       <motion.div
         className="earlier-work"
-        initial={{ opacity: 0, y: 46, scale: 0.99 }}
+        initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0, scale: 1 }}
-        viewport={{ once: false, amount: 0.1 }}
+        viewport={{ once: true, amount: 0.1 }}
         transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
       >
         <motion.div
@@ -160,7 +160,7 @@ const Works = () => (
           className="earlier-work-list"
           initial="hidden"
           whileInView="show"
-          viewport={{ once: false, amount: 0.08 }}
+          viewport={{ once: true, amount: 0.08 }}
           variants={{ show: { transition: { staggerChildren: 0.07 } } }}
         >
           {projects.slice(0, 3).map((project, index) => (
@@ -170,11 +170,11 @@ const Works = () => (
               target="_blank"
               rel="noreferrer"
               variants={{
-                hidden: { opacity: 0, y: 32, scale: 0.97 },
+                hidden: { opacity: 0, y: 10 },
                 show: { opacity: 1, y: 0, scale: 1 },
               }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              whileHover={{ y: -4 }}
+              whileHover={{ y: -2 }}
             >
               <div className="earlier-work-image">
                 <img src={project.image} alt={project.name + " interface"} loading="lazy" />
