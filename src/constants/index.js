@@ -76,8 +76,6 @@ export const caseStudies = [
       "Integrated sign-in, password-reset email and notifications, and experimented with in-app purchases.",
       "Ran closed testing and handled Google Play review and release.",
     ],
-    challenge:
-      "When the hosting setup blocked password-reset emails, I switched email providers.",
   },
   {
     number: "02",
@@ -97,8 +95,6 @@ export const caseStudies = [
       "Go API integration and follow-up on unclear transaction records",
       "Stakeholder demos and documentation of a few application-security concerns",
     ],
-    challenge:
-      "Financial records involve several people and account types. A recurring part of the work was clarifying who initiated a transaction, who received it and how it should appear to the user.",
   },
 ];
 

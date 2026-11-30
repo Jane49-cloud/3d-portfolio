@@ -90,11 +90,6 @@ const CaseStudy = ({ study, index }) => (
       </div>
     </div>
 
-    <div className="case-challenge">
-      <span>One challenge</span>
-      <p>{study.challenge}</p>
-    </div>
-
     <footer className="case-footer">
       <ul aria-label={study.name + " technologies"}>
         {study.stack.map((item) => <li key={item}>{item}</li>)}
@@ -126,11 +121,6 @@ const Works = () => (
           <p className="eyebrow"><span>01</span> Product case studies</p>
           <h2>A closer look at<br /><em>selected work.</em></h2>
         </div>
-        <p>
-          LifeFast follows an independent product from idea to Google Play.
-          Ziya looks at fintech work across a mobile app and an administration
-          dashboard. Together, they show different parts of how I work.
-        </p>
       </motion.header>
 
       <div className="case-study-list">
